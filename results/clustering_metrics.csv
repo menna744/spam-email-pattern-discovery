@@ -1,0 +1,4 @@
+representation,k,silhouette,davies_bouldin,inertia,largest_cluster_%,smallest_cluster
+clean,20,0.0536,2.0656,14870.4,36.8,132
+stemmed,20,0.049,2.1406,14877.4,35.5,132
+lemmatized,20,0.0503,2.1032,14840.6,36.1,93

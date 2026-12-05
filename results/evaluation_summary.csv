@@ -1,0 +1,4 @@
+representation,vocab_size_before_tfidf,silhouette,davies_bouldin,calinski_harabasz,balance,ratio (cohesion / separation),size-weighted precision %,knn_accuracy,knn_precision,knn_recall,knn_f1,gap (spam-spam minus spam-ham)
+clean,157162,0.0526,2.0656,468.0,0.779,2.72,83.1,0.9865,0.9854,0.988,0.9867,0.0095
+stemmed,132242,0.0485,2.1406,449.0,0.771,2.42,83.2,0.9868,0.9854,0.9886,0.987,0.0095
+lemmatized,148364,0.049,2.1032,457.7,0.77,2.54,83.7,0.986,0.9846,0.988,0.9863,0.0099

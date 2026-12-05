@@ -77,18 +77,19 @@ The matrices are stored in CSR sparse format for efficient storage and computati
 ```text
 spam-email-pattern-discovery/
 ├── data/
-│   ├── raw/                  # Downloaded dataset
+│   ├── raw/                  # Downloaded dataset (not included)
 │   ├── processed/            # Generated CSV files
 │   └── features/             # Generated TF-IDF matrices and vectorizers
 ├── notebooks/
-│   | 1_data_eda.ipynb
-|   |2_text_preprocessing.ipynb
-|   |3_feature_extraction.ipynb
-|   |similarity_analysis.ipynb
-|   |clustering.ipynb
-|   |evaluation.ipynb
+│   ├── 1_data_eda.ipynb
+│   ├── 2_text_preprocessing.ipynb
+│   ├── 3_feature_extraction.ipynb
+│   ├── similarity_analysis.ipynb
+│   ├── clustering.ipynb
+│   └── evaluation.ipynb
 ├── results/
-│   └── figures/              # Generated visualizations
+│   ├── figures/              # Generated visualizations
+│   └── *.csv                 # Clustering, similarity and evaluation tables
 ├── src/                      # Source code modules
 ├── .gitignore
 ├── README.md

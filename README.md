@@ -74,7 +74,7 @@ The matrices are stored in CSR sparse format for efficient storage and computati
 
 ## Repository Structure
 
-```text
+
 spam-email-pattern-discovery/
 ├── data/
 │   ├── raw/                  # Downloaded dataset (not included)

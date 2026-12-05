@@ -26,9 +26,9 @@ After data preparation, the dataset used in the current implementation contains 
 | **1. Data Preparation & EDA** | Handle missing values and duplicates, combine subject and message, and explore class distribution and email lengths. | Completed |
 | **2. Text Preprocessing** | Text cleaning, tokenization, stopword removal, Porter Stemming, POS tagging, and WordNet Lemmatization. | Completed |
 | **3. Feature Extraction** | Generate TF-IDF vectors and apply vocabulary filtering. | Completed |
-| **4. Similarity Analysis** | Compute cosine similarity and analyze similarity distributions. | Planned |
-| **5. Spam Pattern Discovery** | Group similar emails and identify recurring spam patterns. | Planned |
-| **6. Evaluation** | Evaluate spam grouping precision and compare the preprocessing representations. | Planned |
+| **4. Similarity Analysis** | Compute cosine similarity and analyze similarity distributions. | Completed |
+| **5. Spam Pattern Discovery** | Group similar emails and identify recurring spam patterns. | Completed |
+| **6. Evaluation** | Evaluate spam grouping precision and compare the preprocessing representations. | Completed |
 
 ## Text Preprocessing
 
@@ -81,9 +81,12 @@ spam-email-pattern-discovery/
 │   ├── processed/            # Generated CSV files
 │   └── features/             # Generated TF-IDF matrices and vectorizers
 ├── notebooks/
-│   ├── 01_data_preparation_eda.ipynb
-│   ├── 02_text_preprocessing.ipynb
-│   └── 03_feature_extraction.ipynb
+│   | 1_data_eda.ipynb
+|   |2_text_preprocessing.ipynb
+|   |3_feature_extraction.ipynb
+|   |similarity_analysis.ipynb
+|   |clustering.ipynb
+|   |evaluation.ipynb
 ├── results/
 │   └── figures/              # Generated visualizations
 ├── src/                      # Source code modules
